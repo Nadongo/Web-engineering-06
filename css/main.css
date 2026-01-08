@@ -238,6 +238,19 @@ body {
   flex-wrap: wrap;
 }
 
+.pancake_menu_list {
+  display: inline;
+  justify-content: center;
+  flex-wrap: nowrap;
+}
+.pancake_menu_item {
+  width: au;
+  display: flex;
+  flex-direction: row-reverse;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.4);
+  margin-bottom: 20px;
+}
+
 .menu_list_recommended {
   /* トップページのメニューリストには別途paddingの設定（マルチクラス） */
   padding-bottom: 50px;
